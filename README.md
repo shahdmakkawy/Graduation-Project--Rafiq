@@ -12,7 +12,7 @@ University academic regulations can be complex and difficult to navigate. Rafiq 
 
 The complete documentation of the Rafiq graduation project is available here:
 
-[**View Full Project Documentation (PDF)**](docs/Rafiq_Graduation_Project_Documentation.pdf)
+📘 [View Full Graduation Project Documentation](https://shahdmakkawy.github.io/Graduation-Project--Rafiq/)
 
 The documentation covers the overall system, including its analysis, design, architecture, implementation, and AI-powered components.
 
