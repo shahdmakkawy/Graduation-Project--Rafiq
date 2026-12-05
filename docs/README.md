@@ -8,7 +8,7 @@ Rafiq is a smart academic management system designed to support university stude
 
 This folder contains the complete graduation project report, documenting the system's analysis, design, architecture, implementation, and future development opportunities.
 
-📘 **[Read the Full Graduation Project Documentation](Rafiq_Graduation_Project_Documentation.pdf)**
+📘 [View Full Graduation Project Documentation](https://shahdmakkawy.github.io/Graduation-Project--Rafiq/)
 
 ## Documentation Coverage
 
