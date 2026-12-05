@@ -10,13 +10,11 @@ University academic regulations can be complex and difficult to navigate. Rafiq 
 
 ## 📄 Graduation Project Documentation
 
-The complete documentation of the Rafiq graduation project is available here:
+Rafiq was developed as a collaborative graduation project. The complete project documentation covers the overall system, including its analysis, design, architecture, implementation, and AI-powered components.
 
-📘 [View Full Graduation Project Documentation](https://shahdmakkawy.github.io/Graduation-Project--Rafiq/)
+📘 **[View Full Graduation Project Documentation](https://shahdmakkawy.github.io/Graduation-Project--Rafiq/)**
 
-The documentation covers the overall system, including its analysis, design, architecture, implementation, and AI-powered components.
-
-> **Repository Scope:** This repository focuses on the AI component of Rafiq. The documentation presents the complete graduation project developed collaboratively by the team.
+> **Repository Scope:** This repository focuses on the AI component of Rafiq, while the linked documentation presents the complete graduation project developed collaboratively by the team.
 
 ## ✨ Key Features
 
@@ -59,18 +57,22 @@ The backend follows a Retrieval-Augmented Generation workflow:
 ## 📁 Project Structure
 
 ```text
-rafiq-bot/
+Graduation-Project--Rafiq/
 │
 ├── app.py
 ├── utils.py
 ├── requirements.txt
 ├── runtime.txt
 ├── final_regulation_final_clean.json
+├── .gitignore
 │
 ├── chroma_db/
 ├── chroma_db_AI_Regulation/
 │
-└── .gitignore
+└── docs/
+    ├── README.md
+    ├── index.html
+    └── Rafiq_Graduation_Project_Documentation.pdf
 ```
 
 ### Main Components
@@ -80,6 +82,7 @@ rafiq-bot/
 - **final_regulation_final_clean.json:** Contains academic regulation data used for local retrieval fallback.
 - **requirements.txt:** Specifies the Python dependencies.
 - **chroma_db directories:** Existing vector database directories included in the repository. The current retrieval implementation uses Pinecone with local JSON fallback.
+- **docs/:** Contains the complete graduation project documentation and the GitHub Pages viewer used to display the report directly in the browser.
 
 ## ⚙️ Getting Started
 
@@ -91,8 +94,8 @@ rafiq-bot/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/shahdmakkawy/rafiq-bot.git
-cd rafiq-bot
+git clone https://github.com/shahdmakkawy/Graduation-Project--Rafiq.git
+cd Graduation-Project--Rafiq
 ```
 
 ### 2. Create a Virtual Environment
