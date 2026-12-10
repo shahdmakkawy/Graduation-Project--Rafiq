@@ -12,13 +12,13 @@ University academic regulations can be complex and difficult to navigate. Rafiq 
 
 Watch the demo of Rafiq in action:
 
-"▶️ Watch Rafiq Demo" (https://github.com/shahdmakkawy/Graduation-Project--Rafiq/releases/tag/v1.0.0)
+[▶️ Watch Rafiq Demo](https://github.com/shahdmakkawy/Graduation-Project--Rafiq/releases/tag/v1.0.0)
 
 ## 📄 Graduation Project Documentation
 
 Rafiq was developed as a collaborative graduation project. The complete project documentation covers the overall system, including its analysis, design, architecture, implementation, and AI-powered components.
 
-📘 **[View Full Graduation Project Documentation](https://shahdmakkawy.github.io/Graduation-Project--Rafiq/)**
+[📘 View Full Graduation Project Documentation](https://shahdmakkawy.github.io/Graduation-Project--Rafiq/)
 
 > **Repository Scope:** This repository focuses on the AI component of Rafiq, while the linked documentation presents the complete graduation project developed collaboratively by the team.
 
