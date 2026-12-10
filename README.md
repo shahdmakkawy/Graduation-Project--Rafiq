@@ -8,6 +8,12 @@ Rafiq leverages **Retrieval-Augmented Generation (RAG)** and **Large Language Mo
 
 University academic regulations can be complex and difficult to navigate. Rafiq addresses this challenge by providing a conversational interface that retrieves relevant regulatory information and generates contextual responses tailored to students' academic profiles.
 
+🎥 Project Demo
+
+Watch the demo of Rafiq in action:
+
+"▶️ Watch Rafiq Demo" (https://github.com/shahdmakkawy/Graduation-Project--Rafiq/releases/tag/v1.0.0)
+
 ## 📄 Graduation Project Documentation
 
 Rafiq was developed as a collaborative graduation project. The complete project documentation covers the overall system, including its analysis, design, architecture, implementation, and AI-powered components.
