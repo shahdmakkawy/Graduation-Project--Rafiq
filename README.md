@@ -10,9 +10,7 @@ University academic regulations can be complex and difficult to navigate. Rafiq 
 
 ## 🎥 Project Demo
 
-Watch Rafiq in action:
-
-[![Rafiq Demo](https://img.youtube.com/vi/9tdQjeyC44M/maxresdefault.jpg)](https://youtu.be/9tdQjeyC44M)
+[![Rafiq Demo](assets/rafiq-demo-thumbnail.png)](https://youtu.be/9tdQjeyC44M)
 
 [▶️ Watch Full Demo on YouTube](https://youtu.be/9tdQjeyC44M)
 
